@@ -46,6 +46,6 @@ including the human-authored selection, arrangement, editing, and other original
 This LICENSE does not grant rights under privacy/publicity rights, trademark rights,
 or any third-party rights that may apply to referenced materials.
 
-All media assets in this repository are © 2025 Seoyul Son. See LICENSE.
+All media assets in this repository are © 2025 VoidIndex (율무차한스푼). See LICENSE.
 
 Contact for permissions: voidindex.official@gmail.com
