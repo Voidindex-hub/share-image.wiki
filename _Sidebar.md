@@ -10,7 +10,7 @@
 ### 🚪 Start Here
 - **[[Home]]**
 - [[Gallery]]
-- [[FAQ]]
+- [[LICENSE]]
 - [[업데이트 로그]]
 
 ### 🧭 World Map
