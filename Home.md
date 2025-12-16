@@ -11,4 +11,20 @@
 
 ## YMY
 
+### 강도윤
+<img src="https://github.com/user-attachments/assets/34f39050-75e6-44b3-8f6a-8bcc93551e23" alt="Doyoon_썸넬" width="300">
+<img src="https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09" alt="Doyoon_main" width="300">
+<img src="https://github.com/user-attachments/assets/b4fa05b3-d93d-45a1-98a6-59a79523f4bb" alt="Doyoon_shy" width="300">
+<img src="https://github.com/user-attachments/assets/7c7be281-9ba1-4173-91f9-3f4628d8eb83" alt="Doyoon_sex" width="300">
+
+```
+![Doyoon_main](https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09)
+```
+```
+![Doyoon_shy](https://github.com/user-attachments/assets/b4fa05b3-d93d-45a1-98a6-59a79523f4bb)
+```
+```
+![Doyoon_sex](https://github.com/user-attachments/assets/7c7be281-9ba1-4173-91f9-3f4628d8eb83)
+```
+
 ## Delta
