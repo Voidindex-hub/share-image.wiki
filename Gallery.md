@@ -4,7 +4,7 @@
 
 ## 현무왕조
 <img src="https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5" alt="Title" width="300">
-<img src="https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905" alt="BackHyunram" width="300">
+<img src="https://github.com/user-attachments/assets/000b1546-867d-4157-aa99-52a9e552df88" alt="Hyummu" width="300">
 <img src="https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905" alt="BackHyunram" width="300">
 <img src="https://github.com/user-attachments/assets/cd9d94e9-97aa-4b43-b17f-07dce23e2c77" alt="YoonHagyun" width="300">
 <img src="https://github.com/user-attachments/assets/c98edac5-29eb-4a0e-80df-10e271d43545" alt="ImUnso" width="300">
@@ -14,16 +14,19 @@
 ![title](https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5)
 ```
 ```
-![Doyoon_main](https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09)
+![Hyummu](https://github.com/user-attachments/assets/000b1546-867d-4157-aa99-52a9e552df88)
 ```
 ```
-![Doyoon_main](https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09)
+![BackHyunram](https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905)
 ```
 ```
-![Doyoon_main](https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09)
+![YoonHagyun](https://github.com/user-attachments/assets/cd9d94e9-97aa-4b43-b17f-07dce23e2c77)
 ```
 ```
-![Doyoon_main](https://github.com/user-attachments/assets/47418495-d1ca-4696-8783-63db8df18f09)
+![ImUnso](https://github.com/user-attachments/assets/c98edac5-29eb-4a0e-80df-10e271d43545)
+```
+```
+![JeongJinyu](github.com/user-attachments/assets/8ed5521c-844b-48c5-9a1e-eb9da64d0003)
 ```
 
 ## YMY
