@@ -26,7 +26,7 @@
 ![ImUnso](https://github.com/user-attachments/assets/c98edac5-29eb-4a0e-80df-10e271d43545)
 ```
 ```
-![JeongJinyu](github.com/user-attachments/assets/8ed5521c-844b-48c5-9a1e-eb9da64d0003)
+![JeongJinyu](https://github.com/user-attachments/assets/8ed5521c-844b-48c5-9a1e-eb9da64d0003)
 ```
 
 ## YMY
