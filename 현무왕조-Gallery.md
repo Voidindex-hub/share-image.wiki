@@ -1,12 +1,5 @@
 # 현무왕조 Gallery
 
-## A.N.W.
-<img src="https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77" alt="si-an-water" width="300">
-
-```
-![si-an-water](https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77)
-```
-
 ## 현무왕조
 <img src="https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5" alt="Title" width="300">
 <img src="https://github.com/user-attachments/assets/000b1546-867d-4157-aa99-52a9e552df88" alt="Hyummu" width="300">
