@@ -9,8 +9,8 @@
 
 ### 🚪 Start Here
 - **[[Home]]**
-- [[Gallery]]
-- [[업데이트 로그]]
+- [[현무왕조 Gallery]]
+- [[A.N.W. Gallery]]
 
 ### 🧭 World Map
 - [[현무왕조]]
