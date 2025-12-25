@@ -1,9 +1,10 @@
 # 현무왕조 Gallery
 ## 현무
 
+
 ## 현무왕조
 <img src="https://github.com/user-attachments/assets/5f31dbb1-5314-4b7a-b54b-8da3cb124863" alt="Title" width="300">
-<img src="https://github.com/user-attachments/assets/000b1546-867d-4157-aa99-52a9e552df88" alt="Hyummu" width="300">
+<img src="https://github.com/user-attachments/assets/d113d3a5-191b-4e61-b001-521463d3451f" alt="Hyummu" width="300">
 <img src="https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905" alt="BackHyunram" width="300">
 <img src="https://github.com/user-attachments/assets/cd9d94e9-97aa-4b43-b17f-07dce23e2c77" alt="YoonHagyun" width="300">
 <img src="https://github.com/user-attachments/assets/c98edac5-29eb-4a0e-80df-10e271d43545" alt="ImUnso" width="300">
@@ -13,7 +14,7 @@
 ![title](https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5)
 ```
 ```
-![Hyummu](https://github.com/user-attachments/assets/5f31dbb1-5314-4b7a-b54b-8da3cb124863)
+![Hyummu](https://github.com/user-attachments/assets/d113d3a5-191b-4e61-b001-521463d3451f)
 ```
 ```
 ![BackHyunram](https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905)
