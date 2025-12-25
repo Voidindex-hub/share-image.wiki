@@ -1,10 +1,10 @@
 # Gallery
 
 ## A.N.W.
-![si-an](https://github.com/user-attachments/assets/c066faea-913b-4ac6-aa57-561eb5cac1f1)
+<img src="https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77" alt="si-an-water" width="300">
 
 ```
-![si-an](https://github.com/user-attachments/assets/c066faea-913b-4ac6-aa57-561eb5cac1f1)
+![si-an-water](https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77)
 ```
 
 ## 현무왕조
