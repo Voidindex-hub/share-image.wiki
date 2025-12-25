@@ -10,10 +10,10 @@
 ```
 
 ### 동물형
-<img src="https://github.com/user-attachments/assets/ec707681-91e5-460a-b881-78db41e2f23d" alt="si-an-water" width="300">
+<img src="https://github.com/user-attachments/assets/634be5d2-bc43-44eb-b2fc-0be4ace0b01e" alt="si-an-water" width="300">
 
 ```
-![si-an-winter](https://github.com/user-attachments/assets/ec707681-91e5-460a-b881-78db41e2f23d)
+![si-an-winter](https://github.com/user-attachments/assets/634be5d2-bc43-44eb-b2fc-0be4ace0b01e)
 ```
 
 ## 임화윤
