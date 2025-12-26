@@ -1,5 +1,18 @@
 # 현무왕조 Gallery
 ## 현무
+## 백린
+<img src="https://github.com/user-attachments/assets/83aa7cc0-fc11-47cc-92ad-cf1c968ec5f1" alt="Backlin" width="300">
+
+```
+![Backlin_메인](https://github.com/user-attachments/assets/83aa7cc0-fc11-47cc-92ad-cf1c968ec5f1)
+```
+
+## 현린
+<img src="https://github.com/user-attachments/assets/a7ca0e48-7ab3-42dc-b0dc-626b247b9f0f" alt="Hyunlin" width="300">
+
+```
+![Hyunlin](https://github.com/user-attachments/assets/a7ca0e48-7ab3-42dc-b0dc-626b247b9f0f)
+```
 
 
 ## 현무왕조
