@@ -14,10 +14,10 @@
 ![Hyunlin](https://github.com/user-attachments/assets/a7ca0e48-7ab3-42dc-b0dc-626b247b9f0f)
 ```
 ## 백린과 현린. 썸네일
-<img src="https://github.com/user-attachments/assets/f7847360-c63c-4925-9938-048de7a2febb" alt="BandH" width="300">
+<img src="https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d" alt="BandH" width="300">
 
 ```
-![BandH](https://github.com/user-attachments/assets/f7847360-c63c-4925-9938-048de7a2febb)
+![BandH](https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d)
 ```
 
 ## 현무왕조
