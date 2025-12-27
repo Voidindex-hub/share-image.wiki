@@ -1,5 +1,13 @@
 # 현무왕조 Gallery
 ## 현무
+## 백린&현린
+## 썸네일
+<img src="https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d" alt="BandH" width="300">
+
+```
+![BandH](https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d)
+```
+
 ## 백린
 <img src="https://github.com/user-attachments/assets/83aa7cc0-fc11-47cc-92ad-cf1c968ec5f1" alt="Backlin" width="300">
 
@@ -13,24 +21,26 @@
 ```
 ![Hyunlin](https://github.com/user-attachments/assets/a7ca0e48-7ab3-42dc-b0dc-626b247b9f0f)
 ```
-## 백린과 현린. 썸네일
-<img src="https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d" alt="BandH" width="300">
-
-```
-![BandH](https://github.com/user-attachments/assets/ccba2f65-fe07-4b0a-88c3-4614e37b443d)
-```
 
 ## 현무왕조
+### 썸네일
 <img src="https://github.com/user-attachments/assets/5f31dbb1-5314-4b7a-b54b-8da3cb124863" alt="Title" width="300">
+<img src="github.com/user-attachments/assets/100d7a7f-dd2d-497e-ad19-447a55a637aa" alt="Thumbnail" width="300">
+
+```
+![title](https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5)
+```
+```
+![Thumbnail](github.com/user-attachments/assets/100d7a7f-dd2d-497e-ad19-447a55a637aa)
+```
+
+### 현무
 <img src="https://github.com/user-attachments/assets/d113d3a5-191b-4e61-b001-521463d3451f" alt="Hyummu" width="300">
 <img src="https://github.com/user-attachments/assets/0f79e4a7-ad7f-4776-ab75-54e789522905" alt="BackHyunram" width="300">
 <img src="https://github.com/user-attachments/assets/cd9d94e9-97aa-4b43-b17f-07dce23e2c77" alt="YoonHagyun" width="300">
 <img src="https://github.com/user-attachments/assets/c98edac5-29eb-4a0e-80df-10e271d43545" alt="ImUnso" width="300">
 <img src="https://github.com/user-attachments/assets/8ed5521c-844b-48c5-9a1e-eb9da64d0003" alt="JeongJinyu" width="300">
 
-```
-![title](https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5)
-```
 ```
 ![Hyummu](https://github.com/user-attachments/assets/d113d3a5-191b-4e61-b001-521463d3451f)
 ```
