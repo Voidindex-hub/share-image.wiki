@@ -1,4 +1,13 @@
 # 현무왕조 Gallery
+## 현무왕조
+### 썸네일
+<img src="https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b" alt="Thumbnail" width="300">
+
+
+```
+![Thumbnail](https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b)
+```
+
 ## 현무
 ## 백린&현린
 ## 썸네일
@@ -20,15 +29,6 @@
 
 ```
 ![Hyunlin](https://github.com/user-attachments/assets/a7ca0e48-7ab3-42dc-b0dc-626b247b9f0f)
-```
-
-## 현무왕조
-### 썸네일
-<img src="https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b" alt="Thumbnail" width="300"
-
-
-```
-![Thumbnail](https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b)
 ```
 
 ### 현무
