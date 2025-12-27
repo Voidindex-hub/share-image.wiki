@@ -24,14 +24,11 @@
 
 ## 현무왕조
 ### 썸네일
-<img src="https://github.com/user-attachments/assets/5f31dbb1-5314-4b7a-b54b-8da3cb124863" alt="Title" width="300">
-<img src="github.com/user-attachments/assets/100d7a7f-dd2d-497e-ad19-447a55a637aa" alt="Thumbnail" width="300">
+<img src="https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b" alt="Thumbnail" width="300"
+
 
 ```
-![title](https://github.com/user-attachments/assets/ea7374e3-df3b-4463-a0cb-bbf5070212c5)
-```
-```
-![Thumbnail](github.com/user-attachments/assets/100d7a7f-dd2d-497e-ad19-447a55a637aa)
+![Thumbnail](https://github.com/user-attachments/assets/1a7d97eb-8604-40e2-945b-5c582f49999b)
 ```
 
 ### 현무
