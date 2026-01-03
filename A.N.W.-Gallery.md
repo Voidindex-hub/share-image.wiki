@@ -18,9 +18,10 @@
 
 ## 임화윤
 ### 인간형
+<img src="https://github.com/user-attachments/assets/d626d4d4-676d-4fd3-9358-4bee3f2d8562" alt="hwayoon" width="300">
 
 ```
-![임화윤_등짝_껌열](https://github.com/user-attachments/assets/d626d4d4-676d-4fd3-9358-4bee3f2d8562)
+![hwayoon](https://github.com/user-attachments/assets/d626d4d4-676d-4fd3-9358-4bee3f2d8562)
 ```
 
 ### 동물형
