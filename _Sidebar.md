@@ -11,6 +11,7 @@
 - **[[Home]]**
 - [[현무왕조 Gallery]]
 - [[A.N.W. Gallery]]
+- [[YMY Gallery]]
 
 ### 🧭 World Map
 - [[현무왕조]]
