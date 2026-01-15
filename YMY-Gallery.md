@@ -12,10 +12,10 @@
 
 
 ## 류시윤
-<img src="https://github.com/user-attachments/assets/592e367a-284d-4f55-9525-5cc7ab893d18" alt="Siyoon_M" width="300">
+<img src="https://github.com/user-attachments/assets/8a9ceaf3-91e6-4a8b-947f-5d68237862fc" alt="Habin_M" width="300">
 
 ```
-![Siyoon_M](https://github.com/user-attachments/assets/592e367a-284d-4f55-9525-5cc7ab893d18)
+![Siyoon_M](https://github.com/user-attachments/assets/8a9ceaf3-91e6-4a8b-947f-5d68237862fc)
 ```
 
 ## 류하빈
