@@ -5,7 +5,9 @@
 ## 신율
 <img src="https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f" alt="Yul_M" width="300">
 
-
+```
+<img src="https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f" alt="Yul_M" width="300">
+```
 ```
 ![Yul_M](https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f)
 ```
