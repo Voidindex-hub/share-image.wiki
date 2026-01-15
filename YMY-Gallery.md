@@ -1,6 +1,8 @@
 # A.N.W. Gallery
 ## 썸네일
-
+```
+![Honeycam 2026-01-15 18-59-49](https://github.com/user-attachments/assets/eb786a2e-16f4-4ff9-a24a-ac2b718a591b)
+```
 
 ## 신율
 <img src="https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f" alt="Yul_M" width="300">
