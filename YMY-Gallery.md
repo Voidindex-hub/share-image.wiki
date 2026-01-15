@@ -1,43 +1,31 @@
 # A.N.W. Gallery
 ## 썸네일
-<img src="https://github.com/user-attachments/assets/c9512e72-5d9b-42d9-99f6-8ba03f812b1e" alt="siantitle" width="300">
-<img src="https://github.com/user-attachments/assets/6ce8eb89-c012-4843-93aa-1c17d8c10645" alt="whayoontitle" width="300">
+
+
+## 신율
+<img src="https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc52" alt="Yul_M" width="300">
 
 ```
-![whayoontitle](https://github.com/user-attachments/assets/6ce8eb89-c012-4843-93aa-1c17d8c10645)
-```
-```
-![siantitle](https://github.com/user-attachments/assets/c9512e72-5d9b-42d9-99f6-8ba03f812b1e)
+![Yul_M](https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc5)
 ```
 
-
-
-## 백시안
-### 인간형
-<img src="https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77" alt="si-an-water" width="300">
-
+## 류시윤
+<img src="https://github.com/user-attachments/assets/21f71629-ab2b-4e25-a55f-b24a6baa1c92" alt="Siyoon_M" width="300">
 
 ```
-![si-an-water](https://github.com/user-attachments/assets/38c5dcd5-e2cc-45ef-a798-7e30ea12fa77)
+![Siyoon_M](https://github.com/user-attachments/assets/21f71629-ab2b-4e25-a55f-b24a6baa1c92)
 ```
 
-### 동물형
-<img src="https://github.com/user-attachments/assets/c37f1f42-4207-4871-968b-30fd826f6ecd" alt="si-an-water" width="300">
+## 류하빈
+<img src="https://github.com/user-attachments/assets/fb35dd73-4f2e-41e5-8051-e709a1c11a83" alt="Habin_M" width="300">
 
 ```
-![si-an-winter](https://github.com/user-attachments/assets/c37f1f42-4207-4871-968b-30fd826f6ecd)
+![Habin_M](https://github.com/user-attachments/assets/fb35dd73-4f2e-41e5-8051-e709a1c11a83)
 ```
 
-## 임화윤
-### 인간형
-<img src="https://github.com/user-attachments/assets/d626d4d4-676d-4fd3-9358-4bee3f2d8562" alt="hwayoon" width="300">
+## 강도윤
+<img src="https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc52" alt="Doyoon_M" width="300">
 
 ```
-![hwayoon](https://github.com/user-attachments/assets/d626d4d4-676d-4fd3-9358-4bee3f2d8562)
+![Doyoon_M](https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc5)
 ```
-
-### 동물형
-
-## 윤서한
-
-## 정세현
