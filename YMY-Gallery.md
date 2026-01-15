@@ -1,6 +1,6 @@
 # A.N.W. Gallery
 ## 썸네일
-<img src="https://github.com/user-attachments/assets/eb786a2e-16f4-4ff9-a24a-ac2b718a591b" alt="Yul_M" width="300">
+<img src="https://github.com/user-attachments/assets/eb786a2e-16f4-4ff9-a24a-ac2b718a591b" alt="thumb" width="300">
 
 ```
 ![thumb](https://github.com/user-attachments/assets/eb786a2e-16f4-4ff9-a24a-ac2b718a591b)
