@@ -3,24 +3,26 @@
 
 
 ## 신율
-<img src="https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc52" alt="Yul_M" width="300">
+<img src="https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f" alt="Yul_M" width="300">
+
 
 ```
-![Yul_M](https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc5)
+![Yul_M](https://github.com/user-attachments/assets/a136832e-d4ea-426c-87af-bde8d80c863f)
 ```
+
 
 ## 류시윤
-<img src="https://github.com/user-attachments/assets/21f71629-ab2b-4e25-a55f-b24a6baa1c92" alt="Siyoon_M" width="300">
+<img src="https://github.com/user-attachments/assets/592e367a-284d-4f55-9525-5cc7ab893d18" alt="Siyoon_M" width="300">
 
 ```
-![Siyoon_M](https://github.com/user-attachments/assets/21f71629-ab2b-4e25-a55f-b24a6baa1c92)
+![Siyoon_M](https://github.com/user-attachments/assets/592e367a-284d-4f55-9525-5cc7ab893d18)
 ```
 
 ## 류하빈
-<img src="https://github.com/user-attachments/assets/fb35dd73-4f2e-41e5-8051-e709a1c11a83" alt="Habin_M" width="300">
+<img src="https://github.com/user-attachments/assets/85fc17e7-8a8a-446c-b661-628c52edeaf9" alt="Habin_M" width="300">
 
 ```
-![Habin_M](https://github.com/user-attachments/assets/fb35dd73-4f2e-41e5-8051-e709a1c11a83)
+![Habin_M](https://github.com/user-attachments/assets/85fc17e7-8a8a-446c-b661-628c52edeaf9)
 ```
 
 ## 강도윤
