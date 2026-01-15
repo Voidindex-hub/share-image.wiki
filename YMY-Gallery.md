@@ -28,8 +28,8 @@
 ```
 
 ## 강도윤
-<img src="https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc52" alt="Doyoon_M" width="300">
+<img src="https://github.com/user-attachments/assets/be490821-d014-4a62-ad9b-30f46a0ce8e6" alt="Doyoon_M" width="300">
 
 ```
-![Doyoon_M](https://github.com/user-attachments/assets/e88f33e1-47f7-4294-b422-ca9c012c1cc5)
+![Doyoon_M](https://github.com/user-attachments/assets/be490821-d014-4a62-ad9b-30f46a0ce8e6)
 ```
